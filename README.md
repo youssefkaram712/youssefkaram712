@@ -4,7 +4,6 @@
 
 I build voice and chat agents that talk to Arabic-speaking customers in production. My work runs from scoping a use case with the customer to a working agent inside their own environment: conversation design, production prompts, RAG knowledge bases, API integrations, and testing on live calls.
 
-- Built and shipped the AI agent for **e-finance**, demonstrated live at **Cairo ICT 2026**.
 - Run proofs of concept across real estate, insurance, automotive, logistics, retail, healthcare and government.
 - Tune agents for **Egyptian and Saudi Arabic**: dialect, how numbers and names are spoken, and when to hand off to a human.
 
